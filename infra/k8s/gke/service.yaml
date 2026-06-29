@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gifted-archimedes-37a17fe330-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: gifted-archimedes-37a17fe330
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
